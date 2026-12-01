@@ -1,156 +1,6 @@
 {
-  "updatedAt": "2026-11-30T12:58:01.879Z",
+  "updatedAt": "2026-12-01T05:31:50.071Z",
   "games": [
-    {
-      "id": 2026020400,
-      "date": "2026-11-27T18:00:00Z",
-      "status": "OFF",
-      "away": "Maple Leafs",
-      "home": "Bruins",
-      "awayScore": 3,
-      "homeScore": 1,
-      "venue": "TD Garden"
-    },
-    {
-      "id": 2026020401,
-      "date": "2026-11-27T18:00:00Z",
-      "status": "OFF",
-      "away": "Flames",
-      "home": "Devils",
-      "awayScore": 3,
-      "homeScore": 5,
-      "venue": "Prudential Center"
-    },
-    {
-      "id": 2026020402,
-      "date": "2026-11-27T18:00:00Z",
-      "status": "OFF",
-      "away": "Mammoth",
-      "home": "Predators",
-      "awayScore": 6,
-      "homeScore": 5,
-      "venue": "Bridgestone Arena"
-    },
-    {
-      "id": 2026020403,
-      "date": "2026-11-27T19:00:00Z",
-      "status": "OFF",
-      "away": "Stars",
-      "home": "Blues",
-      "awayScore": 3,
-      "homeScore": 5,
-      "venue": "Enterprise Center"
-    },
-    {
-      "id": 2026020404,
-      "date": "2026-11-27T20:00:00Z",
-      "status": "OFF",
-      "away": "Senators",
-      "home": "Lightning",
-      "awayScore": 6,
-      "homeScore": 2,
-      "venue": "Benchmark International Arena"
-    },
-    {
-      "id": 2026020405,
-      "date": "2026-11-27T20:00:00Z",
-      "status": "OFF",
-      "away": "Canucks",
-      "home": "Flyers",
-      "awayScore": 2,
-      "homeScore": 5,
-      "venue": "Xfinity Mobile Arena"
-    },
-    {
-      "id": 2026020406,
-      "date": "2026-11-27T20:00:00Z",
-      "status": "OFF",
-      "away": "Panthers",
-      "home": "Capitals",
-      "awayScore": 3,
-      "homeScore": 2,
-      "venue": "Capital One Arena"
-    },
-    {
-      "id": 2026020407,
-      "date": "2026-11-27T20:00:00Z",
-      "status": "OFF",
-      "away": "Red Wings",
-      "home": "Blue Jackets",
-      "awayScore": 2,
-      "homeScore": 0,
-      "venue": "Nationwide Arena"
-    },
-    {
-      "id": 2026020408,
-      "date": "2026-11-27T21:00:00Z",
-      "status": "OFF",
-      "away": "Avalanche",
-      "home": "Wild",
-      "awayScore": 4,
-      "homeScore": 3,
-      "venue": "Grand Casino Arena"
-    },
-    {
-      "id": 2026020409,
-      "date": "2026-11-27T21:00:00Z",
-      "status": "OFF",
-      "away": "Kings",
-      "home": "Ducks",
-      "awayScore": 5,
-      "homeScore": 3,
-      "venue": "Honda Center"
-    },
-    {
-      "id": 2026020410,
-      "date": "2026-11-27T21:00:00Z",
-      "status": "OFF",
-      "away": "Golden Knights",
-      "home": "Sharks",
-      "awayScore": 1,
-      "homeScore": 4,
-      "venue": "SAP Center at San Jose"
-    },
-    {
-      "id": 2026020411,
-      "date": "2026-11-27T22:30:00Z",
-      "status": "OFF",
-      "away": "Rangers",
-      "home": "Blackhawks",
-      "awayScore": 1,
-      "homeScore": 2,
-      "venue": "United Center"
-    },
-    {
-      "id": 2026020412,
-      "date": "2026-11-28T00:30:00Z",
-      "status": "OFF",
-      "away": "Jets",
-      "home": "Islanders",
-      "awayScore": 3,
-      "homeScore": 1,
-      "venue": "UBS Arena"
-    },
-    {
-      "id": 2026020413,
-      "date": "2026-11-28T01:00:00Z",
-      "status": "OFF",
-      "away": "Penguins",
-      "home": "Sabres",
-      "awayScore": 6,
-      "homeScore": 3,
-      "venue": "KeyBank Center"
-    },
-    {
-      "id": 2026020414,
-      "date": "2026-11-28T01:00:00Z",
-      "status": "OFF",
-      "away": "Kraken",
-      "home": "Oilers",
-      "awayScore": 4,
-      "homeScore": 2,
-      "venue": "Rogers Place"
-    },
     {
       "id": 2026020415,
       "date": "2026-11-28T21:00:00Z",
@@ -304,61 +154,61 @@
     {
       "id": 2026020430,
       "date": "2026-11-30T18:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Senators",
       "home": "Predators",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 3,
+      "homeScore": 2,
       "venue": "Bridgestone Arena"
     },
     {
       "id": 2026020431,
       "date": "2026-12-01T00:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Hurricanes",
       "home": "Rangers",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 0,
       "venue": "Madison Square Garden"
     },
     {
       "id": 2026020432,
       "date": "2026-12-01T00:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Blue Jackets",
       "home": "Penguins",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 3,
       "venue": "PPG Paints Arena"
     },
     {
       "id": 2026020433,
       "date": "2026-12-01T00:30:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Flyers",
       "home": "Maple Leafs",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 3,
       "venue": "Scotiabank Arena"
     },
     {
       "id": 2026020434,
       "date": "2026-12-01T00:30:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Blackhawks",
       "home": "Jets",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 3,
+      "homeScore": 2,
       "venue": "Canada Life Centre"
     },
     {
       "id": 2026020435,
       "date": "2026-12-01T02:30:00Z",
-      "status": "FUT",
+      "status": "FINAL",
       "away": "Canadiens",
       "home": "Mammoth",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 0,
+      "homeScore": 1,
       "venue": "Delta Center"
     },
     {
@@ -860,6 +710,106 @@
       "awayScore": null,
       "homeScore": null,
       "venue": "Rogers Arena"
+    },
+    {
+      "id": 2026020486,
+      "date": "2026-12-09T00:00:00Z",
+      "status": "FUT",
+      "away": "Golden Knights",
+      "home": "Canadiens",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Centre Bell"
+    },
+    {
+      "id": 2026020487,
+      "date": "2026-12-09T00:00:00Z",
+      "status": "FUT",
+      "away": "Ducks",
+      "home": "Senators",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Canadian Tire Centre"
+    },
+    {
+      "id": 2026020488,
+      "date": "2026-12-09T00:00:00Z",
+      "status": "FUT",
+      "away": "Bruins",
+      "home": "Panthers",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Amerant Bank Arena"
+    },
+    {
+      "id": 2026020490,
+      "date": "2026-12-09T00:00:00Z",
+      "status": "FUT",
+      "away": "Rangers",
+      "home": "Hurricanes",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Lenovo Center"
+    },
+    {
+      "id": 2026020492,
+      "date": "2026-12-09T00:00:00Z",
+      "status": "FUT",
+      "away": "Flyers",
+      "home": "Jets",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Canada Life Centre"
+    },
+    {
+      "id": 2026020489,
+      "date": "2026-12-09T00:30:00Z",
+      "status": "FUT",
+      "away": "Blackhawks",
+      "home": "Penguins",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "PPG Paints Arena"
+    },
+    {
+      "id": 2026020491,
+      "date": "2026-12-09T01:00:00Z",
+      "status": "FUT",
+      "away": "Avalanche",
+      "home": "Blues",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Enterprise Center"
+    },
+    {
+      "id": 2026020493,
+      "date": "2026-12-09T01:00:00Z",
+      "status": "FUT",
+      "away": "Predators",
+      "home": "Flames",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Scotiabank Saddledome"
+    },
+    {
+      "id": 2026020494,
+      "date": "2026-12-09T01:00:00Z",
+      "status": "FUT",
+      "away": "Oilers",
+      "home": "Wild",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Grand Casino Arena"
+    },
+    {
+      "id": 2026020495,
+      "date": "2026-12-09T03:00:00Z",
+      "status": "FUT",
+      "away": "Kraken",
+      "home": "Sharks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "SAP Center at San Jose"
     }
   ]
 }
