@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T03:55:07.073Z",
+  "updatedAt": "2026-12-04T14:21:30.321Z",
   "games": [
     {
       "id": 2026020436,
@@ -184,7 +184,7 @@
     {
       "id": 2026020454,
       "date": "2026-12-04T01:00:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Blackhawks",
       "home": "Predators",
       "awayScore": 0,
@@ -194,7 +194,7 @@
     {
       "id": 2026020455,
       "date": "2026-12-04T01:00:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Sabres",
       "home": "Flames",
       "awayScore": 4,
@@ -204,7 +204,7 @@
     {
       "id": 2026020456,
       "date": "2026-12-04T01:00:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Capitals",
       "home": "Oilers",
       "awayScore": 2,
@@ -214,31 +214,31 @@
     {
       "id": 2026020457,
       "date": "2026-12-04T03:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Stars",
       "home": "Kraken",
-      "awayScore": 1,
-      "homeScore": 2,
+      "awayScore": 3,
+      "homeScore": 4,
       "venue": "Climate Pledge Arena"
     },
     {
       "id": 2026020458,
       "date": "2026-12-04T03:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Mammoth",
       "home": "Golden Knights",
       "awayScore": 1,
-      "homeScore": 2,
+      "homeScore": 6,
       "venue": "T-Mobile Arena"
     },
     {
       "id": 2026020459,
       "date": "2026-12-04T03:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Wild",
       "home": "Kings",
-      "awayScore": 1,
-      "homeScore": 0,
+      "awayScore": 5,
+      "homeScore": 3,
       "venue": "Crypto.com Arena"
     },
     {
