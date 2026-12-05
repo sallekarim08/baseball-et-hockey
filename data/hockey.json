@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:09:30.387Z",
+  "updatedAt": "2026-12-05T17:45:34.336Z",
   "games": [
     {
       "id": 2026020445,
@@ -184,7 +184,7 @@
     {
       "id": 2026020463,
       "date": "2026-12-05T03:00:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Kraken",
       "home": "Ducks",
       "awayScore": 4,
@@ -194,7 +194,7 @@
     {
       "id": 2026020464,
       "date": "2026-12-05T18:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Red Wings",
       "home": "Bruins",
       "awayScore": null,
@@ -204,7 +204,7 @@
     {
       "id": 2026020465,
       "date": "2026-12-05T18:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Panthers",
       "home": "Canadiens",
       "awayScore": null,
