@@ -1,36 +1,6 @@
 {
-  "updatedAt": "2026-12-05T23:50:58.188Z",
+  "updatedAt": "2026-12-06T05:55:41.468Z",
   "games": [
-    {
-      "id": 2026020445,
-      "date": "2026-12-03T00:30:00Z",
-      "status": "OFF",
-      "away": "Lightning",
-      "home": "Canadiens",
-      "awayScore": 2,
-      "homeScore": 1,
-      "venue": "Centre Bell"
-    },
-    {
-      "id": 2026020446,
-      "date": "2026-12-03T01:00:00Z",
-      "status": "OFF",
-      "away": "Penguins",
-      "home": "Blues",
-      "awayScore": 3,
-      "homeScore": 2,
-      "venue": "Enterprise Center"
-    },
-    {
-      "id": 2026020447,
-      "date": "2026-12-03T02:30:00Z",
-      "status": "OFF",
-      "away": "Jets",
-      "home": "Mammoth",
-      "awayScore": 5,
-      "homeScore": 6,
-      "venue": "Delta Center"
-    },
     {
       "id": 2026020448,
       "date": "2026-12-04T00:00:00Z",
@@ -244,71 +214,71 @@
     {
       "id": 2026020469,
       "date": "2026-12-06T00:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Lightning",
       "home": "Senators",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 0,
+      "homeScore": 4,
       "venue": "Canadian Tire Centre"
     },
     {
       "id": 2026020470,
       "date": "2026-12-06T00:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Avalanche",
       "home": "Rangers",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 4,
+      "homeScore": 3,
       "venue": "Madison Square Garden"
     },
     {
       "id": 2026020471,
       "date": "2026-12-06T00:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Maple Leafs",
       "home": "Hurricanes",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 3,
+      "homeScore": 4,
       "venue": "Lenovo Center"
     },
     {
       "id": 2026020472,
       "date": "2026-12-06T00:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Jets",
       "home": "Golden Knights",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 3,
       "venue": "T-Mobile Arena"
     },
     {
       "id": 2026020473,
       "date": "2026-12-06T01:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Flyers",
       "home": "Wild",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 2,
       "venue": "Grand Casino Arena"
     },
     {
       "id": 2026020474,
       "date": "2026-12-06T03:00:00Z",
-      "status": "FUT",
+      "status": "FINAL",
       "away": "Mammoth",
       "home": "Kings",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 4,
       "venue": "Crypto.com Arena"
     },
     {
       "id": 2026020475,
       "date": "2026-12-06T03:00:00Z",
-      "status": "FUT",
+      "status": "FINAL",
       "away": "Stars",
       "home": "Canucks",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 2,
       "venue": "Rogers Arena"
     },
     {
@@ -820,6 +790,46 @@
       "awayScore": null,
       "homeScore": null,
       "venue": "Climate Pledge Arena"
+    },
+    {
+      "id": 2026020527,
+      "date": "2026-12-13T18:00:00Z",
+      "status": "FUT",
+      "away": "Bruins",
+      "home": "Hurricanes",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Lenovo Center"
+    },
+    {
+      "id": 2026020528,
+      "date": "2026-12-13T23:00:00Z",
+      "status": "FUT",
+      "away": "Blue Jackets",
+      "home": "Rangers",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Madison Square Garden"
+    },
+    {
+      "id": 2026020529,
+      "date": "2026-12-14T00:00:00Z",
+      "status": "FUT",
+      "away": "Ducks",
+      "home": "Maple Leafs",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Scotiabank Arena"
+    },
+    {
+      "id": 2026020530,
+      "date": "2026-12-14T01:00:00Z",
+      "status": "FUT",
+      "away": "Lightning",
+      "home": "Blues",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Enterprise Center"
     }
   ]
 }
