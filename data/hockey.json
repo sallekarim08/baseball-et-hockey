@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:55:41.468Z",
+  "updatedAt": "2026-12-06T15:18:56.697Z",
   "games": [
     {
       "id": 2026020448,
@@ -264,7 +264,7 @@
     {
       "id": 2026020474,
       "date": "2026-12-06T03:00:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Mammoth",
       "home": "Kings",
       "awayScore": 1,
@@ -274,7 +274,7 @@
     {
       "id": 2026020475,
       "date": "2026-12-06T03:00:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Stars",
       "home": "Canucks",
       "awayScore": 5,
