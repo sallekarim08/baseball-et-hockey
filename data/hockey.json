@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:18:56.697Z",
+  "updatedAt": "2026-12-06T23:56:38.349Z",
   "games": [
     {
       "id": 2026020448,
@@ -284,27 +284,27 @@
     {
       "id": 2026020476,
       "date": "2026-12-06T20:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Sharks",
       "home": "Penguins",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 3,
       "venue": "PPG Paints Arena"
     },
     {
       "id": 2026020477,
       "date": "2026-12-06T22:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Predators",
       "home": "Blues",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 3,
       "venue": "Enterprise Center"
     },
     {
       "id": 2026020478,
       "date": "2026-12-07T00:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Senators",
       "home": "Canadiens",
       "awayScore": null,
@@ -314,7 +314,7 @@
     {
       "id": 2026020479,
       "date": "2026-12-07T00:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Oilers",
       "home": "Blackhawks",
       "awayScore": null,
