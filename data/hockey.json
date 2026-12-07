@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:59:26.620Z",
+  "updatedAt": "2026-12-07T22:30:12.763Z",
   "games": [
     {
       "id": 2026020460,
@@ -224,11 +224,11 @@
     {
       "id": 2026020482,
       "date": "2026-12-07T18:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Avalanche",
       "home": "Islanders",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 1,
       "venue": "UBS Arena"
     },
     {
