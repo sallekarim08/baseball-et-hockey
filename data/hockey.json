@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:10:40.728Z",
+  "updatedAt": "2026-12-12T17:44:43.456Z",
   "games": [
     {
       "id": 2026020496,
@@ -144,47 +144,47 @@
     {
       "id": 2026020510,
       "date": "2026-12-12T00:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Rangers",
       "home": "Red Wings",
-      "awayScore": 4,
-      "homeScore": 3,
+      "awayScore": 5,
+      "homeScore": 4,
       "venue": "Little Caesars Arena"
     },
     {
       "id": 2026020511,
       "date": "2026-12-12T00:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Flames",
       "home": "Flyers",
       "awayScore": 0,
-      "homeScore": 3,
+      "homeScore": 4,
       "venue": "Xfinity Mobile Arena"
     },
     {
       "id": 2026020512,
       "date": "2026-12-12T00:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Islanders",
       "home": "Hurricanes",
       "awayScore": 2,
-      "homeScore": 2,
+      "homeScore": 3,
       "venue": "Lenovo Center"
     },
     {
       "id": 2026020513,
       "date": "2026-12-12T03:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Kings",
       "home": "Sharks",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 5,
       "venue": "SAP Center at San Jose"
     },
     {
       "id": 2026020514,
       "date": "2026-12-12T18:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Devils",
       "home": "Bruins",
       "awayScore": null,
@@ -194,7 +194,7 @@
     {
       "id": 2026020515,
       "date": "2026-12-12T18:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Canadiens",
       "home": "Blue Jackets",
       "awayScore": null,
