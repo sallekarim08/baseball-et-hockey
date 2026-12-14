@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:33:10.095Z",
+  "updatedAt": "2026-12-14T18:34:22.469Z",
   "games": [
     {
       "id": 2026020510,
@@ -184,37 +184,37 @@
     {
       "id": 2026020528,
       "date": "2026-12-13T23:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Blue Jackets",
       "home": "Rangers",
       "awayScore": 1,
-      "homeScore": 0,
+      "homeScore": 2,
       "venue": "Madison Square Garden"
     },
     {
       "id": 2026020529,
       "date": "2026-12-14T00:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Ducks",
       "home": "Maple Leafs",
-      "awayScore": 0,
-      "homeScore": 0,
+      "awayScore": 4,
+      "homeScore": 3,
       "venue": "Scotiabank Arena"
     },
     {
       "id": 2026020530,
       "date": "2026-12-14T01:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Lightning",
       "home": "Blues",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 7,
+      "homeScore": 2,
       "venue": "Enterprise Center"
     },
     {
       "id": 2026020531,
       "date": "2026-12-14T19:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Sabres",
       "home": "Senators",
       "awayScore": null,
