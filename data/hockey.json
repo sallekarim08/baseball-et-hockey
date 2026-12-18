@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:00:05.646Z",
+  "updatedAt": "2026-12-18T17:38:25.954Z",
   "games": [
     {
       "id": 2026020536,
@@ -234,7 +234,7 @@
     {
       "id": 2026020560,
       "date": "2026-12-18T18:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Blackhawks",
       "home": "Senators",
       "awayScore": null,
