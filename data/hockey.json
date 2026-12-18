@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:38:25.954Z",
+  "updatedAt": "2026-12-18T21:37:31.705Z",
   "games": [
     {
       "id": 2026020536,
@@ -234,11 +234,11 @@
     {
       "id": 2026020560,
       "date": "2026-12-18T18:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Blackhawks",
       "home": "Senators",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 1,
       "venue": "PSD Bank Dome"
     },
     {
