@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:54:07.269Z",
+  "updatedAt": "2026-12-19T23:43:38.522Z",
   "games": [
     {
       "id": 2026020547,
@@ -214,7 +214,7 @@
     {
       "id": 2026020568,
       "date": "2026-12-19T18:00:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Flames",
       "home": "Panthers",
       "awayScore": 1,
@@ -224,17 +224,17 @@
     {
       "id": 2026020569,
       "date": "2026-12-19T20:30:00Z",
-      "status": "LIVE",
+      "status": "FINAL",
       "away": "Mammoth",
       "home": "Oilers",
-      "awayScore": 0,
-      "homeScore": 0,
+      "awayScore": 2,
+      "homeScore": 3,
       "venue": "Rogers Place"
     },
     {
       "id": 2026020570,
       "date": "2026-12-20T00:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Lightning",
       "home": "Maple Leafs",
       "awayScore": null,
@@ -244,7 +244,7 @@
     {
       "id": 2026020571,
       "date": "2026-12-20T00:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Blues",
       "home": "Capitals",
       "awayScore": null,
@@ -254,7 +254,7 @@
     {
       "id": 2026020572,
       "date": "2026-12-20T00:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Kings",
       "home": "Blue Jackets",
       "awayScore": null,
@@ -264,7 +264,7 @@
     {
       "id": 2026020573,
       "date": "2026-12-20T00:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Canadiens",
       "home": "Wild",
       "awayScore": null,
@@ -274,7 +274,7 @@
     {
       "id": 2026020574,
       "date": "2026-12-20T00:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Stars",
       "home": "Jets",
       "awayScore": null,
