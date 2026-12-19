@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:33:07.079Z",
+  "updatedAt": "2026-12-19T20:54:07.269Z",
   "games": [
     {
       "id": 2026020547,
@@ -204,31 +204,31 @@
     {
       "id": 2026020567,
       "date": "2026-12-19T17:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Bruins",
       "home": "Devils",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 5,
       "venue": "Prudential Center"
     },
     {
       "id": 2026020568,
       "date": "2026-12-19T18:00:00Z",
-      "status": "FUT",
+      "status": "FINAL",
       "away": "Flames",
       "home": "Panthers",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 4,
       "venue": "Amerant Bank Arena"
     },
     {
       "id": 2026020569,
       "date": "2026-12-19T20:30:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Mammoth",
       "home": "Oilers",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 0,
+      "homeScore": 0,
       "venue": "Rogers Place"
     },
     {
