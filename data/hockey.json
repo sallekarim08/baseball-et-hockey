@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:31:11.237Z",
+  "updatedAt": "2026-12-19T16:33:07.079Z",
   "games": [
     {
       "id": 2026020547,
@@ -204,7 +204,7 @@
     {
       "id": 2026020567,
       "date": "2026-12-19T17:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Bruins",
       "home": "Devils",
       "awayScore": null,
