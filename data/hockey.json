@@ -1,116 +1,6 @@
 {
-  "updatedAt": "2026-12-18T21:37:31.705Z",
+  "updatedAt": "2026-12-19T03:57:10.554Z",
   "games": [
-    {
-      "id": 2026020536,
-      "date": "2026-12-16T00:00:00Z",
-      "status": "OFF",
-      "away": "Panthers",
-      "home": "Bruins",
-      "awayScore": 3,
-      "homeScore": 4,
-      "venue": "TD Garden"
-    },
-    {
-      "id": 2026020537,
-      "date": "2026-12-16T00:00:00Z",
-      "status": "OFF",
-      "away": "Flames",
-      "home": "Sabres",
-      "awayScore": 3,
-      "homeScore": 4,
-      "venue": "KeyBank Center"
-    },
-    {
-      "id": 2026020539,
-      "date": "2026-12-16T00:00:00Z",
-      "status": "OFF",
-      "away": "Rangers",
-      "home": "Devils",
-      "awayScore": 3,
-      "homeScore": 2,
-      "venue": "Prudential Center"
-    },
-    {
-      "id": 2026020540,
-      "date": "2026-12-16T00:00:00Z",
-      "status": "OFF",
-      "away": "Lightning",
-      "home": "Penguins",
-      "awayScore": 2,
-      "homeScore": 6,
-      "venue": "PPG Paints Arena"
-    },
-    {
-      "id": 2026020541,
-      "date": "2026-12-16T00:00:00Z",
-      "status": "OFF",
-      "away": "Hurricanes",
-      "home": "Blue Jackets",
-      "awayScore": 8,
-      "homeScore": 2,
-      "venue": "Nationwide Arena"
-    },
-    {
-      "id": 2026020538,
-      "date": "2026-12-16T00:30:00Z",
-      "status": "OFF",
-      "away": "Kings",
-      "home": "Red Wings",
-      "awayScore": 0,
-      "homeScore": 3,
-      "venue": "Little Caesars Arena"
-    },
-    {
-      "id": 2026020542,
-      "date": "2026-12-16T01:00:00Z",
-      "status": "OFF",
-      "away": "Jets",
-      "home": "Blues",
-      "awayScore": 2,
-      "homeScore": 1,
-      "venue": "Enterprise Center"
-    },
-    {
-      "id": 2026020543,
-      "date": "2026-12-16T01:00:00Z",
-      "status": "OFF",
-      "away": "Kraken",
-      "home": "Predators",
-      "awayScore": 8,
-      "homeScore": 2,
-      "venue": "Bridgestone Arena"
-    },
-    {
-      "id": 2026020544,
-      "date": "2026-12-16T01:00:00Z",
-      "status": "OFF",
-      "away": "Maple Leafs",
-      "home": "Wild",
-      "awayScore": 2,
-      "homeScore": 3,
-      "venue": "Grand Casino Arena"
-    },
-    {
-      "id": 2026020545,
-      "date": "2026-12-16T02:00:00Z",
-      "status": "OFF",
-      "away": "Islanders",
-      "home": "Mammoth",
-      "awayScore": 3,
-      "homeScore": 2,
-      "venue": "Delta Center"
-    },
-    {
-      "id": 2026020546,
-      "date": "2026-12-16T02:30:00Z",
-      "status": "OFF",
-      "away": "Capitals",
-      "home": "Stars",
-      "awayScore": 3,
-      "homeScore": 1,
-      "venue": "American Airlines Center"
-    },
     {
       "id": 2026020547,
       "date": "2026-12-17T00:30:00Z",
@@ -244,71 +134,71 @@
     {
       "id": 2026020561,
       "date": "2026-12-19T00:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Predators",
       "home": "Rangers",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 1,
       "venue": "Madison Square Garden"
     },
     {
       "id": 2026020562,
       "date": "2026-12-19T00:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Red Wings",
       "home": "Flyers",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 5,
       "venue": "Xfinity Mobile Arena"
     },
     {
       "id": 2026020563,
       "date": "2026-12-19T00:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Kraken",
       "home": "Penguins",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 4,
+      "homeScore": 5,
       "venue": "PPG Paints Arena"
     },
     {
       "id": 2026020559,
       "date": "2026-12-19T00:30:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Canadiens",
       "home": "Sabres",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 3,
+      "homeScore": 4,
       "venue": "KeyBank Center"
     },
     {
       "id": 2026020564,
       "date": "2026-12-19T01:00:00Z",
-      "status": "FUT",
+      "status": "FINAL",
       "away": "Ducks",
       "home": "Wild",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 3,
       "venue": "Grand Casino Arena"
     },
     {
       "id": 2026020565,
       "date": "2026-12-19T02:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Hurricanes",
       "home": "Avalanche",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 2,
       "venue": "Ball Arena"
     },
     {
       "id": 2026020566,
       "date": "2026-12-19T03:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Islanders",
       "home": "Golden Knights",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 0,
       "venue": "T-Mobile Arena"
     },
     {
@@ -650,6 +540,116 @@
       "awayScore": null,
       "homeScore": null,
       "venue": "Climate Pledge Arena"
+    },
+    {
+      "id": 2026020601,
+      "date": "2026-12-26T23:00:00Z",
+      "status": "FUT",
+      "away": "Lightning",
+      "home": "Panthers",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Amerant Bank Arena"
+    },
+    {
+      "id": 2026020602,
+      "date": "2026-12-27T00:00:00Z",
+      "status": "FUT",
+      "away": "Islanders",
+      "home": "Bruins",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "TD Garden"
+    },
+    {
+      "id": 2026020603,
+      "date": "2026-12-27T00:00:00Z",
+      "status": "FUT",
+      "away": "Devils",
+      "home": "Sabres",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "KeyBank Center"
+    },
+    {
+      "id": 2026020604,
+      "date": "2026-12-27T00:00:00Z",
+      "status": "FUT",
+      "away": "Maple Leafs",
+      "home": "Canadiens",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Centre Bell"
+    },
+    {
+      "id": 2026020606,
+      "date": "2026-12-27T00:00:00Z",
+      "status": "FUT",
+      "away": "Penguins",
+      "home": "Hurricanes",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Lenovo Center"
+    },
+    {
+      "id": 2026020607,
+      "date": "2026-12-27T00:00:00Z",
+      "status": "FUT",
+      "away": "Red Wings",
+      "home": "Predators",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Bridgestone Arena"
+    },
+    {
+      "id": 2026020608,
+      "date": "2026-12-27T00:00:00Z",
+      "status": "FUT",
+      "away": "Jets",
+      "home": "Wild",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Grand Casino Arena"
+    },
+    {
+      "id": 2026020605,
+      "date": "2026-12-27T01:00:00Z",
+      "status": "FUT",
+      "away": "Blue Jackets",
+      "home": "Capitals",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Capital One Arena"
+    },
+    {
+      "id": 2026020609,
+      "date": "2026-12-27T03:00:00Z",
+      "status": "FUT",
+      "away": "Canucks",
+      "home": "Flames",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Scotiabank Saddledome"
+    },
+    {
+      "id": 2026020610,
+      "date": "2026-12-27T03:00:00Z",
+      "status": "FUT",
+      "away": "Mammoth",
+      "home": "Kings",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Crypto.com Arena"
+    },
+    {
+      "id": 2026020611,
+      "date": "2026-12-27T03:00:00Z",
+      "status": "FUT",
+      "away": "Golden Knights",
+      "home": "Sharks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "SAP Center at San Jose"
     }
   ]
 }
