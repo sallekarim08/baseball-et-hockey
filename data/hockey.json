@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:45:36.517Z",
+  "updatedAt": "2026-12-20T11:40:33.998Z",
   "games": [
     {
       "id": 2026020551,
@@ -244,11 +244,11 @@
     {
       "id": 2026020575,
       "date": "2026-12-20T03:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Sharks",
       "home": "Canucks",
-      "awayScore": 1,
-      "homeScore": 0,
+      "awayScore": 2,
+      "homeScore": 1,
       "venue": "Rogers Arena"
     },
     {
