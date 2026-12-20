@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-19T23:43:38.522Z",
+  "updatedAt": "2026-12-20T03:45:36.517Z",
   "games": [
-    {
-      "id": 2026020547,
-      "date": "2026-12-17T00:30:00Z",
-      "status": "OFF",
-      "away": "Rangers",
-      "home": "Flyers",
-      "awayScore": 2,
-      "homeScore": 4,
-      "venue": "Xfinity Mobile Arena"
-    },
-    {
-      "id": 2026020548,
-      "date": "2026-12-17T02:00:00Z",
-      "status": "OFF",
-      "away": "Islanders",
-      "home": "Avalanche",
-      "awayScore": 3,
-      "homeScore": 5,
-      "venue": "Ball Arena"
-    },
-    {
-      "id": 2026020549,
-      "date": "2026-12-17T02:00:00Z",
-      "status": "OFF",
-      "away": "Canucks",
-      "home": "Ducks",
-      "awayScore": 2,
-      "homeScore": 4,
-      "venue": "Honda Center"
-    },
-    {
-      "id": 2026020550,
-      "date": "2026-12-17T03:00:00Z",
-      "status": "OFF",
-      "away": "Sharks",
-      "home": "Golden Knights",
-      "awayScore": 4,
-      "homeScore": 3,
-      "venue": "T-Mobile Arena"
-    },
     {
       "id": 2026020551,
       "date": "2026-12-18T00:00:00Z",
@@ -224,7 +184,7 @@
     {
       "id": 2026020569,
       "date": "2026-12-19T20:30:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Mammoth",
       "home": "Oilers",
       "awayScore": 2,
@@ -234,61 +194,61 @@
     {
       "id": 2026020570,
       "date": "2026-12-20T00:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Lightning",
       "home": "Maple Leafs",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 1,
       "venue": "Scotiabank Arena"
     },
     {
       "id": 2026020571,
       "date": "2026-12-20T00:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Blues",
       "home": "Capitals",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 2,
       "venue": "Capital One Arena"
     },
     {
       "id": 2026020572,
       "date": "2026-12-20T00:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Kings",
       "home": "Blue Jackets",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 5,
+      "homeScore": 6,
       "venue": "Nationwide Arena"
     },
     {
       "id": 2026020573,
       "date": "2026-12-20T00:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Canadiens",
       "home": "Wild",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 4,
+      "homeScore": 3,
       "venue": "Grand Casino Arena"
     },
     {
       "id": 2026020574,
       "date": "2026-12-20T00:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Stars",
       "home": "Jets",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 2,
+      "homeScore": 4,
       "venue": "Canada Life Centre"
     },
     {
       "id": 2026020575,
       "date": "2026-12-20T03:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Sharks",
       "home": "Canucks",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 0,
       "venue": "Rogers Arena"
     },
     {
@@ -650,6 +610,76 @@
       "awayScore": null,
       "homeScore": null,
       "venue": "SAP Center at San Jose"
+    },
+    {
+      "id": 2026020612,
+      "date": "2026-12-27T20:00:00Z",
+      "status": "FUT",
+      "away": "Flyers",
+      "home": "Blackhawks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "United Center"
+    },
+    {
+      "id": 2026020614,
+      "date": "2026-12-27T22:00:00Z",
+      "status": "FUT",
+      "away": "Rangers",
+      "home": "Blues",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Enterprise Center"
+    },
+    {
+      "id": 2026020613,
+      "date": "2026-12-27T23:00:00Z",
+      "status": "FUT",
+      "away": "Oilers",
+      "home": "Blue Jackets",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Nationwide Arena"
+    },
+    {
+      "id": 2026020615,
+      "date": "2026-12-28T00:00:00Z",
+      "status": "FUT",
+      "away": "Stars",
+      "home": "Canadiens",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Centre Bell"
+    },
+    {
+      "id": 2026020616,
+      "date": "2026-12-28T00:00:00Z",
+      "status": "FUT",
+      "away": "Bruins",
+      "home": "Devils",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Prudential Center"
+    },
+    {
+      "id": 2026020617,
+      "date": "2026-12-28T00:00:00Z",
+      "status": "FUT",
+      "away": "Senators",
+      "home": "Islanders",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "UBS Arena"
+    },
+    {
+      "id": 2026020618,
+      "date": "2026-12-28T01:00:00Z",
+      "status": "FUT",
+      "away": "Avalanche",
+      "home": "Ducks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Honda Center"
     }
   ]
 }
