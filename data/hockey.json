@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:04:31.299Z",
+  "updatedAt": "2026-12-21T14:18:43.487Z",
   "games": [
     {
       "id": 2026020560,
@@ -254,7 +254,7 @@
     {
       "id": 2026020584,
       "date": "2026-12-21T01:00:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Kraken",
       "home": "Avalanche",
       "awayScore": 4,
