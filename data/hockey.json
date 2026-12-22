@@ -1,86 +1,6 @@
 {
-  "updatedAt": "2026-12-21T22:23:06.473Z",
+  "updatedAt": "2026-12-22T05:39:30.845Z",
   "games": [
-    {
-      "id": 2026020560,
-      "date": "2026-12-18T18:00:00Z",
-      "status": "OFF",
-      "away": "Blackhawks",
-      "home": "Senators",
-      "awayScore": 5,
-      "homeScore": 1,
-      "venue": "PSD Bank Dome"
-    },
-    {
-      "id": 2026020561,
-      "date": "2026-12-19T00:00:00Z",
-      "status": "OFF",
-      "away": "Predators",
-      "home": "Rangers",
-      "awayScore": 5,
-      "homeScore": 1,
-      "venue": "Madison Square Garden"
-    },
-    {
-      "id": 2026020562,
-      "date": "2026-12-19T00:00:00Z",
-      "status": "OFF",
-      "away": "Red Wings",
-      "home": "Flyers",
-      "awayScore": 2,
-      "homeScore": 5,
-      "venue": "Xfinity Mobile Arena"
-    },
-    {
-      "id": 2026020563,
-      "date": "2026-12-19T00:00:00Z",
-      "status": "OFF",
-      "away": "Kraken",
-      "home": "Penguins",
-      "awayScore": 4,
-      "homeScore": 5,
-      "venue": "PPG Paints Arena"
-    },
-    {
-      "id": 2026020559,
-      "date": "2026-12-19T00:30:00Z",
-      "status": "OFF",
-      "away": "Canadiens",
-      "home": "Sabres",
-      "awayScore": 3,
-      "homeScore": 4,
-      "venue": "KeyBank Center"
-    },
-    {
-      "id": 2026020564,
-      "date": "2026-12-19T01:00:00Z",
-      "status": "OFF",
-      "away": "Ducks",
-      "home": "Wild",
-      "awayScore": 2,
-      "homeScore": 3,
-      "venue": "Grand Casino Arena"
-    },
-    {
-      "id": 2026020565,
-      "date": "2026-12-19T02:00:00Z",
-      "status": "OFF",
-      "away": "Hurricanes",
-      "home": "Avalanche",
-      "awayScore": 4,
-      "homeScore": 3,
-      "venue": "Ball Arena"
-    },
-    {
-      "id": 2026020566,
-      "date": "2026-12-19T03:00:00Z",
-      "status": "OFF",
-      "away": "Islanders",
-      "home": "Golden Knights",
-      "awayScore": 3,
-      "homeScore": 2,
-      "venue": "T-Mobile Arena"
-    },
     {
       "id": 2026020567,
       "date": "2026-12-19T17:00:00Z",
@@ -274,41 +194,41 @@
     {
       "id": 2026020586,
       "date": "2026-12-22T00:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Blues",
       "home": "Panthers",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 7,
+      "homeScore": 5,
       "venue": "Amerant Bank Arena"
     },
     {
       "id": 2026020587,
       "date": "2026-12-22T00:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Blue Jackets",
       "home": "Flyers",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 4,
+      "homeScore": 3,
       "venue": "Xfinity Mobile Arena"
     },
     {
       "id": 2026020588,
       "date": "2026-12-22T02:00:00Z",
-      "status": "FUT",
+      "status": "OFF",
       "away": "Mammoth",
       "home": "Canucks",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 5,
       "venue": "Rogers Arena"
     },
     {
       "id": 2026020589,
       "date": "2026-12-22T03:00:00Z",
-      "status": "FUT",
+      "status": "CRIT",
       "away": "Hurricanes",
       "home": "Golden Knights",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 3,
       "venue": "T-Mobile Arena"
     },
     {
@@ -670,6 +590,116 @@
       "awayScore": null,
       "homeScore": null,
       "venue": "Rogers Arena"
+    },
+    {
+      "id": 2026020626,
+      "date": "2026-12-30T00:00:00Z",
+      "status": "FUT",
+      "away": "Blue Jackets",
+      "home": "Canadiens",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Centre Bell"
+    },
+    {
+      "id": 2026020627,
+      "date": "2026-12-30T00:00:00Z",
+      "status": "FUT",
+      "away": "Stars",
+      "home": "Senators",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Canadian Tire Centre"
+    },
+    {
+      "id": 2026020628,
+      "date": "2026-12-30T00:00:00Z",
+      "status": "FUT",
+      "away": "Predators",
+      "home": "Lightning",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Benchmark International Arena"
+    },
+    {
+      "id": 2026020629,
+      "date": "2026-12-30T00:00:00Z",
+      "status": "FUT",
+      "away": "Red Wings",
+      "home": "Rangers",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Madison Square Garden"
+    },
+    {
+      "id": 2026020630,
+      "date": "2026-12-30T00:00:00Z",
+      "status": "FUT",
+      "away": "Hurricanes",
+      "home": "Penguins",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "PPG Paints Arena"
+    },
+    {
+      "id": 2026020631,
+      "date": "2026-12-30T01:00:00Z",
+      "status": "FUT",
+      "away": "Golden Knights",
+      "home": "Blackhawks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "United Center"
+    },
+    {
+      "id": 2026020632,
+      "date": "2026-12-30T01:00:00Z",
+      "status": "FUT",
+      "away": "Sharks",
+      "home": "Flames",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Scotiabank Saddledome"
+    },
+    {
+      "id": 2026020633,
+      "date": "2026-12-30T02:00:00Z",
+      "status": "FUT",
+      "away": "Blues",
+      "home": "Avalanche",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Ball Arena"
+    },
+    {
+      "id": 2026020634,
+      "date": "2026-12-30T02:00:00Z",
+      "status": "FUT",
+      "away": "Devils",
+      "home": "Mammoth",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Delta Center"
+    },
+    {
+      "id": 2026020635,
+      "date": "2026-12-30T02:40:00Z",
+      "status": "FUT",
+      "away": "Flyers",
+      "home": "Kraken",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Climate Pledge Arena"
+    },
+    {
+      "id": 2026020636,
+      "date": "2026-12-30T03:00:00Z",
+      "status": "FUT",
+      "away": "Maple Leafs",
+      "home": "Ducks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Honda Center"
     }
   ]
 }
