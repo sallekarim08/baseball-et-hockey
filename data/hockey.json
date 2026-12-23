@@ -1,96 +1,6 @@
 {
-  "updatedAt": "2026-12-22T20:40:57.874Z",
+  "updatedAt": "2026-12-23T01:02:52.766Z",
   "games": [
-    {
-      "id": 2026020567,
-      "date": "2026-12-19T17:00:00Z",
-      "status": "OFF",
-      "away": "Bruins",
-      "home": "Devils",
-      "awayScore": 2,
-      "homeScore": 5,
-      "venue": "Prudential Center"
-    },
-    {
-      "id": 2026020568,
-      "date": "2026-12-19T18:00:00Z",
-      "status": "OFF",
-      "away": "Flames",
-      "home": "Panthers",
-      "awayScore": 1,
-      "homeScore": 4,
-      "venue": "Amerant Bank Arena"
-    },
-    {
-      "id": 2026020569,
-      "date": "2026-12-19T20:30:00Z",
-      "status": "OFF",
-      "away": "Mammoth",
-      "home": "Oilers",
-      "awayScore": 2,
-      "homeScore": 3,
-      "venue": "Rogers Place"
-    },
-    {
-      "id": 2026020570,
-      "date": "2026-12-20T00:00:00Z",
-      "status": "OFF",
-      "away": "Lightning",
-      "home": "Maple Leafs",
-      "awayScore": 5,
-      "homeScore": 1,
-      "venue": "Scotiabank Arena"
-    },
-    {
-      "id": 2026020571,
-      "date": "2026-12-20T00:00:00Z",
-      "status": "OFF",
-      "away": "Blues",
-      "home": "Capitals",
-      "awayScore": 5,
-      "homeScore": 2,
-      "venue": "Capital One Arena"
-    },
-    {
-      "id": 2026020572,
-      "date": "2026-12-20T00:00:00Z",
-      "status": "OFF",
-      "away": "Kings",
-      "home": "Blue Jackets",
-      "awayScore": 5,
-      "homeScore": 6,
-      "venue": "Nationwide Arena"
-    },
-    {
-      "id": 2026020573,
-      "date": "2026-12-20T00:00:00Z",
-      "status": "OFF",
-      "away": "Canadiens",
-      "home": "Wild",
-      "awayScore": 4,
-      "homeScore": 3,
-      "venue": "Grand Casino Arena"
-    },
-    {
-      "id": 2026020574,
-      "date": "2026-12-20T00:00:00Z",
-      "status": "OFF",
-      "away": "Stars",
-      "home": "Jets",
-      "awayScore": 2,
-      "homeScore": 4,
-      "venue": "Canada Life Centre"
-    },
-    {
-      "id": 2026020575,
-      "date": "2026-12-20T03:00:00Z",
-      "status": "OFF",
-      "away": "Sharks",
-      "home": "Canucks",
-      "awayScore": 2,
-      "homeScore": 1,
-      "venue": "Rogers Arena"
-    },
     {
       "id": 2026020577,
       "date": "2026-12-20T13:00:00Z",
@@ -234,67 +144,67 @@
     {
       "id": 2026020590,
       "date": "2026-12-23T00:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Blues",
       "home": "Lightning",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 0,
       "venue": "Benchmark International Arena"
     },
     {
       "id": 2026020591,
       "date": "2026-12-23T00:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Bruins",
       "home": "Islanders",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 0,
+      "homeScore": 2,
       "venue": "UBS Arena"
     },
     {
       "id": 2026020592,
       "date": "2026-12-23T00:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Devils",
       "home": "Rangers",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 0,
+      "homeScore": 0,
       "venue": "Madison Square Garden"
     },
     {
       "id": 2026020593,
       "date": "2026-12-23T00:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Sabres",
       "home": "Penguins",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 1,
       "venue": "PPG Paints Arena"
     },
     {
       "id": 2026020594,
       "date": "2026-12-23T00:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Canadiens",
       "home": "Blue Jackets",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 0,
       "venue": "Nationwide Arena"
     },
     {
       "id": 2026020595,
       "date": "2026-12-23T00:00:00Z",
-      "status": "FUT",
+      "status": "LIVE",
       "away": "Maple Leafs",
       "home": "Red Wings",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 1,
+      "homeScore": 2,
       "venue": "Little Caesars Arena"
     },
     {
       "id": 2026020596,
       "date": "2026-12-23T01:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Jets",
       "home": "Predators",
       "awayScore": null,
@@ -304,7 +214,7 @@
     {
       "id": 2026020597,
       "date": "2026-12-23T01:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Flames",
       "home": "Stars",
       "awayScore": null,
@@ -314,7 +224,7 @@
     {
       "id": 2026020598,
       "date": "2026-12-23T01:00:00Z",
-      "status": "FUT",
+      "status": "PRE",
       "away": "Kings",
       "home": "Wild",
       "awayScore": null,
@@ -700,6 +610,56 @@
       "awayScore": null,
       "homeScore": null,
       "venue": "Honda Center"
+    },
+    {
+      "id": 2026020637,
+      "date": "2026-12-30T21:00:00Z",
+      "status": "FUT",
+      "away": "Capitals",
+      "home": "Islanders",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "UBS Arena"
+    },
+    {
+      "id": 2026020638,
+      "date": "2026-12-31T00:00:00Z",
+      "status": "FUT",
+      "away": "Sabres",
+      "home": "Panthers",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Amerant Bank Arena"
+    },
+    {
+      "id": 2026020639,
+      "date": "2026-12-31T00:30:00Z",
+      "status": "FUT",
+      "away": "Oilers",
+      "home": "Bruins",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "TD Garden"
+    },
+    {
+      "id": 2026020640,
+      "date": "2026-12-31T02:30:00Z",
+      "status": "FUT",
+      "away": "Kraken",
+      "home": "Canucks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Rogers Arena"
+    },
+    {
+      "id": 2026020641,
+      "date": "2026-12-31T03:00:00Z",
+      "status": "FUT",
+      "away": "Maple Leafs",
+      "home": "Kings",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Crypto.com Arena"
     }
   ]
 }
