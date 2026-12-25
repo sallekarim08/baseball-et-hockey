@@ -1,56 +1,6 @@
 {
-  "updatedAt": "2026-12-24T18:19:55.834Z",
+  "updatedAt": "2026-12-25T01:04:55.995Z",
   "games": [
-    {
-      "id": 2026020585,
-      "date": "2026-12-21T19:00:00Z",
-      "status": "OFF",
-      "away": "Capitals",
-      "home": "Maple Leafs",
-      "awayScore": 3,
-      "homeScore": 0,
-      "venue": "Scotiabank Arena"
-    },
-    {
-      "id": 2026020586,
-      "date": "2026-12-22T00:00:00Z",
-      "status": "OFF",
-      "away": "Blues",
-      "home": "Panthers",
-      "awayScore": 7,
-      "homeScore": 5,
-      "venue": "Amerant Bank Arena"
-    },
-    {
-      "id": 2026020587,
-      "date": "2026-12-22T00:00:00Z",
-      "status": "OFF",
-      "away": "Blue Jackets",
-      "home": "Flyers",
-      "awayScore": 4,
-      "homeScore": 3,
-      "venue": "Xfinity Mobile Arena"
-    },
-    {
-      "id": 2026020588,
-      "date": "2026-12-22T02:00:00Z",
-      "status": "OFF",
-      "away": "Mammoth",
-      "home": "Canucks",
-      "awayScore": 1,
-      "homeScore": 5,
-      "venue": "Rogers Arena"
-    },
-    {
-      "id": 2026020589,
-      "date": "2026-12-22T03:00:00Z",
-      "status": "OFF",
-      "away": "Hurricanes",
-      "home": "Golden Knights",
-      "awayScore": 1,
-      "homeScore": 4,
-      "venue": "T-Mobile Arena"
-    },
     {
       "id": 2026020590,
       "date": "2026-12-23T00:00:00Z",
@@ -650,6 +600,56 @@
       "awayScore": null,
       "homeScore": null,
       "venue": "American Airlines Center"
+    },
+    {
+      "id": 2026020650,
+      "date": "2027-01-01T19:00:00Z",
+      "status": "FUT",
+      "away": "Panthers",
+      "home": "Predators",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Bridgestone Arena"
+    },
+    {
+      "id": 2026020651,
+      "date": "2027-01-01T20:00:00Z",
+      "status": "FUT",
+      "away": "Bruins",
+      "home": "Blackhawks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "United Center"
+    },
+    {
+      "id": 2026020652,
+      "date": "2027-01-01T21:00:00Z",
+      "status": "FUT",
+      "away": "Devils",
+      "home": "Ducks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "Honda Center"
+    },
+    {
+      "id": 2026020653,
+      "date": "2027-01-01T21:00:00Z",
+      "status": "FUT",
+      "away": "Flyers",
+      "home": "Sharks",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "SAP Center at San Jose"
+    },
+    {
+      "id": 2026020654,
+      "date": "2027-01-01T23:00:00Z",
+      "status": "FUT",
+      "away": "Wild",
+      "home": "Penguins",
+      "awayScore": null,
+      "homeScore": null,
+      "venue": "PPG Paints Arena"
     }
   ]
 }
