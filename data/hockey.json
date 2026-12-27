@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:28:19.471Z",
+  "updatedAt": "2026-12-27T12:42:12.797Z",
   "games": [
     {
       "id": 2026020601,
@@ -84,31 +84,31 @@
     {
       "id": 2026020609,
       "date": "2026-12-27T03:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Canucks",
       "home": "Flames",
       "awayScore": 1,
-      "homeScore": 0,
+      "homeScore": 2,
       "venue": "Scotiabank Saddledome"
     },
     {
       "id": 2026020610,
       "date": "2026-12-27T03:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Mammoth",
       "home": "Kings",
       "awayScore": 0,
-      "homeScore": 1,
+      "homeScore": 4,
       "venue": "Crypto.com Arena"
     },
     {
       "id": 2026020611,
       "date": "2026-12-27T03:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Golden Knights",
       "home": "Sharks",
       "awayScore": 3,
-      "homeScore": 2,
+      "homeScore": 4,
       "venue": "SAP Center at San Jose"
     },
     {
