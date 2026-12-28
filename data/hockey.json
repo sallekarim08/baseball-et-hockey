@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:36:14.710Z",
+  "updatedAt": "2026-12-28T10:52:51.740Z",
   "games": [
     {
       "id": 2026020601,
@@ -124,61 +124,61 @@
     {
       "id": 2026020614,
       "date": "2026-12-27T22:00:00Z",
-      "status": "CRIT",
+      "status": "OFF",
       "away": "Rangers",
       "home": "Blues",
-      "awayScore": 3,
+      "awayScore": 4,
       "homeScore": 2,
       "venue": "Enterprise Center"
     },
     {
       "id": 2026020613,
       "date": "2026-12-27T23:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Oilers",
       "home": "Blue Jackets",
-      "awayScore": 1,
-      "homeScore": 1,
+      "awayScore": 4,
+      "homeScore": 3,
       "venue": "Nationwide Arena"
     },
     {
       "id": 2026020615,
       "date": "2026-12-28T00:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Stars",
       "home": "Canadiens",
-      "awayScore": 1,
-      "homeScore": 1,
+      "awayScore": 2,
+      "homeScore": 3,
       "venue": "Centre Bell"
     },
     {
       "id": 2026020616,
       "date": "2026-12-28T00:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Bruins",
       "home": "Devils",
-      "awayScore": 1,
-      "homeScore": 0,
+      "awayScore": 4,
+      "homeScore": 1,
       "venue": "Prudential Center"
     },
     {
       "id": 2026020617,
       "date": "2026-12-28T00:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Senators",
       "home": "Islanders",
       "awayScore": 1,
-      "homeScore": 0,
+      "homeScore": 2,
       "venue": "UBS Arena"
     },
     {
       "id": 2026020618,
       "date": "2026-12-28T01:00:00Z",
-      "status": "PRE",
+      "status": "OFF",
       "away": "Avalanche",
       "home": "Ducks",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 3,
+      "homeScore": 4,
       "venue": "Honda Center"
     },
     {
