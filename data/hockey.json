@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T10:52:51.740Z",
+  "updatedAt": "2026-12-28T21:59:31.663Z",
   "games": [
     {
       "id": 2026020601,
@@ -184,11 +184,11 @@
     {
       "id": 2026020619,
       "date": "2026-12-28T19:00:00Z",
-      "status": "FUT",
+      "status": "FINAL",
       "away": "Golden Knights",
       "home": "Wild",
-      "awayScore": null,
-      "homeScore": null,
+      "awayScore": 3,
+      "homeScore": 4,
       "venue": "Grand Casino Arena"
     },
     {
