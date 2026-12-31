@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:06:19.803Z",
+  "updatedAt": "2026-12-31T13:55:31.423Z",
   "games": [
     {
       "id": 2026020619,
@@ -214,7 +214,7 @@
     {
       "id": 2026020640,
       "date": "2026-12-31T02:30:00Z",
-      "status": "FINAL",
+      "status": "OFF",
       "away": "Kraken",
       "home": "Canucks",
       "awayScore": 1,
@@ -224,11 +224,11 @@
     {
       "id": 2026020641,
       "date": "2026-12-31T03:00:00Z",
-      "status": "LIVE",
+      "status": "OFF",
       "away": "Maple Leafs",
       "home": "Kings",
       "awayScore": 2,
-      "homeScore": 1,
+      "homeScore": 3,
       "venue": "Crypto.com Arena"
     },
     {
